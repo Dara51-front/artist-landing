@@ -44,7 +44,7 @@ const FormContainer = ({ className }) => {
     if (values.website) return;
 
     try {
-      const response = await fetch("https://formspree.io/f/mljjvqvr", {
+      const response = await fetch("https://formspree.io/f/xwlbnqdg", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
