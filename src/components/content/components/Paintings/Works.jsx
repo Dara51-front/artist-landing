@@ -136,7 +136,8 @@ export const Works = styled(WorksContainer)`
   .caption-title {
     font-family: var(--font-display);
     font-size: var(--fs-body);
-    color: var(--accent);
+    color: #baad88;
+    font-weight: 300;
   }
 
   @media (hover: hover) {

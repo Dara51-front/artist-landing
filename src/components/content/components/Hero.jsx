@@ -27,7 +27,7 @@ export const Hero = styled(HeroContainer)`
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: 5rem 3rem;
+  padding: 1rem clamp(16px, 2vw, 32px) 3rem clamp(16px, 2vw, 32px);
 
   width: 100%;
   height: 100vh;

@@ -169,7 +169,7 @@ const FormContainer = ({ className }) => {
 
 export const Form = styled(FormContainer)`
   display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
   align-items: stretch;
   background-color: #485f7a;
 

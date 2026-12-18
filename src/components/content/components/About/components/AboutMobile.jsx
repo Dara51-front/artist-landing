@@ -79,9 +79,9 @@ export const AboutMobile = styled(AboutMobileContainer)`
 
 
   .text-block {
-    width: 90%;
+    width: 100%;
     align-self: center;
-    padding: 2rem clamp(16px, 2vw, 32px) 2rem clamp(16px, 2vw, 32px);
+ padding: 1rem clamp(16px, 2vw, 32px) 3rem clamp(16px, 2vw, 32px);
   }
 
   .cards {
