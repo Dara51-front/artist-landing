@@ -1,0 +1,1821 @@
+{
+  "header": {
+    "media": {
+      "email" : { "id": "email", "text": "Artkorolevaf@yandex.ru", "href": "Artkorolevaf@yandex.ru", "img": "../../../public/icon-email.png"},
+      "social": [
+        { "id": "instagram", "href": "https://www.instagram.com/koroleff_a_f?xtok=MjIyemE3eGJteDNw", "img": "../../../public/icon-instagram.png"},
+        { "id": "telegram", "href": "https://t.me/artkorolevaf", "img": "../../../public/icon-telegram.png"}
+      ]
+    },
+    "menu": [
+      { "id": "about", "label": "о художнике" },
+      { "id": "painting", "label": "живопись" },
+      { "id": "sculpture", "label": "скульптура" },
+      { "id": "contacts", "label": "контакты" }
+    ]
+  },
+  "hero": {
+    "src": "__",
+    "title": "Александр Королёв"
+  },
+  "about": {
+    "src": "../../../public/img-Alexandr.png",
+    "slides": [
+      {
+        "i": 0,
+        "id": "bio",
+        "tab": "Биография",
+        "title": "01 / О художнике",
+        "paragraphs": [
+          "Александр Фёдорович Королёв — российский художник-живописец, родился в 1950 году на ст. Любинка Спировского района Тверской области.",
+          "Окончил Московское высшее художественно-промышленное училище (МВХПУ, бывшее Строгановское).",
+          "Профессиональные объединения:"
+        ],
+        "list":  ["Член Союза художников России.", "Член Московского союза художников."]
+      },
+      {
+       "i": 1,
+        "id": "exhibitions",
+        "tab": "Выставки",
+        "title": "02 / Выставочная деятельность",
+        "paragraphs": [
+          "Принимал участие в выставках группы «Мир живописи» на Малой Грузинской улице в Москве в 1980-х годах, а также в выставках в Большом и Малом Манежах, выставочных пространствах Союза художников России на Беговой улице в Москве и Центральном выставочном зале «Манеж» в Санкт-Петербурге.",
+          "Произведения Александра Королёва находятся в частных коллекциях в России и за рубежом."
+        ]
+      },
+      {
+        "i": 2,
+        "id": "solo",
+        "tab": "Персональные",
+        "title": "03 / Персональные выставки",
+        "list":  [
+            "Центральный дом художника, Крымский Вал, Москва — 1997 год",
+            "Выставочное пространство Союза художников России на Беговой улице, Москва — 2015, 2021 и 2025 годы",
+            "Тушинский выставочный зал, Москва — 2005 и 2007 годы",
+            "Краеведческий музей, Вышний Волочёк, Тверская область — 2013, 2015, 2019 и 2024 годы",
+            "Выставочный зал, Удомля, Тверская область — 2015 год",
+            "Академическая дача имени И. Е. Репина, Вышневолоцкий район, Тверская область — 2018 год"
+          ]
+        
+      }
+    ]
+  },
+  "sections": {
+    "painting": { "title": "Живопись" },
+    "sculpture": { "title": "Скульптура" }
+  },
+  "works": [
+  {
+    "id": "perehod",
+    "section": "painting",
+    "title": "Переход",
+    "year": 2024,
+    "size": "50 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/perehod.webp",
+    "src": "/images/works/perehod.webp"
+  },
+  {
+    "id": "portret-s-cvetkom",
+    "section": "painting",
+    "title": "Портрет с цветком",
+    "year": 2017,
+    "size": "70 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/portret-s-cvetkom.webp",
+    "src": "/images/works/portret-s-cvetkom.webp"
+  },
+  {
+    "id": "valaam",
+    "section": "painting",
+    "title": "Валаам",
+    "year": 2017,
+    "size": "20 × 30",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/valaam.webp",
+    "src": "/images/works/valaam.webp"
+  },
+  {
+    "id": "etyud-1",
+    "section": "painting",
+    "title": "Этюд",
+    "year": "",
+    "size": "50 × 35",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/etyud-1.webp",
+    "src": "/images/works/etyud-1.webp"
+  },
+  {
+    "id": "peyzazh",
+    "section": "painting",
+    "title": "Пейзаж",
+    "year": 2019,
+    "size": "15 × 20",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/peyzazh.webp",
+    "src": "/images/works/peyzazh.webp"
+  },
+  {
+    "id": "etyud-2",
+    "section": "painting",
+    "title": "Этюд",
+    "year": 2015,
+    "size": "30 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/etyud-2.webp",
+    "src": "/images/works/etyud-2.webp"
+  },
+  {
+    "id": "zimniy-son",
+    "section": "painting",
+    "title": "Зимний сон",
+    "year": 2024,
+    "size": "90 × 90",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/zimniy-son.webp",
+    "src": "/images/works/zimniy-son.webp"
+  },
+  {
+    "id": "spasitel",
+    "section": "painting",
+    "title": "Спаситель",
+    "year": "",
+    "size": "50 × 50",
+    "technique": "картон, акрил, позолота",
+    "thumb": "/images/works/thumb/spasitel.webp",
+    "src": "/images/works/spasitel.webp"
+  },
+  {
+    "id": "noch",
+    "section": "painting",
+    "title": "Ночь",
+    "year": 2011,
+    "size": "35 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/noch.webp",
+    "src": "/images/works/noch.webp"
+  },
+  {
+    "id": "raspad",
+    "section": "painting",
+    "title": "Распад",
+    "year": 2023,
+    "size": "50 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/raspad.webp",
+    "src": "/images/works/raspad.webp"
+  },
+  {
+    "id": "svetoten",
+    "section": "painting",
+    "title": "Светотень",
+    "year": 2023,
+    "size": "50 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/svetoten.webp",
+    "src": "/images/works/svetoten.webp"
+  },
+  {
+    "id": "osen-1",
+    "section": "painting",
+    "title": "Осень",
+    "year": 2023,
+    "size": "50 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/osen-1.webp",
+    "src": "/images/works/osen-1.webp"
+  },
+  {
+    "id": "etyud-3",
+    "section": "painting",
+    "title": "Этюд",
+    "year": 2010,
+    "size": "35 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/etyud-3.webp",
+    "src": "/images/works/etyud-3.webp"
+  },
+  {
+    "id": "etyud-4",
+    "section": "painting",
+    "title": "Этюд",
+    "year": 2010,
+    "size": "35 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/etyud-4.webp",
+    "src": "/images/works/etyud-4.webp"
+  },
+  {
+    "id": "kartina-175",
+    "section": "painting",
+    "title": "Этюд",
+    "year": 2011,
+    "size": "35 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-175.webp",
+    "src": "/images/works/kartina-175.webp"
+  },
+  {
+    "id": "etyud-5",
+    "section": "painting",
+    "title": "Этюд",
+    "year": 2010,
+    "size": "35 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/etyud-5.webp",
+    "src": "/images/works/etyud-5.webp"
+  },
+  {
+    "id": "kartina-021",
+    "section": "painting",
+    "title": "Тихая жизнь",
+    "year": "",
+    "size": "100 × 100",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-021.webp",
+    "src": "/images/works/kartina-021.webp"
+  },
+  {
+    "id": "stalker",
+    "section": "painting",
+    "title": "Сталкер. Посвящение Эдуарду Артемьеву",
+    "year": 2024,
+    "size": "90 × 70",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/stalker.webp",
+    "src": "/images/works/stalker.webp"
+  },
+  {
+    "id": "smutnye-chuvstva",
+    "section": "painting",
+    "title": "Смутные чувства",
+    "year": 2011,
+    "size": "35 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/smutnye-chuvstva.webp",
+    "src": "/images/works/smutnye-chuvstva.webp"
+  },
+  {
+    "id": "troica",
+    "section": "painting",
+    "title": "Троица",
+    "year": 1988,
+    "size": "Ø 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/troica.webp",
+    "src": "/images/works/troica.webp"
+  },
+  {
+    "id": "russkiy-krest",
+    "section": "painting",
+    "title": "Русский крест",
+    "year": 2023,
+    "size": "70 × 25",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/russkiy-krest.webp",
+    "src": "/images/works/russkiy-krest.webp"
+  },
+  {
+    "id": "zolotymi-listyami",
+    "section": "painting",
+    "title": "Золотыми листьями улетело лето",
+    "year": 2014,
+    "size": "70 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/zolotymi-listyami.webp",
+    "src": "/images/works/zolotymi-listyami.webp"
+  },
+  {
+    "id": "bulgakov-1",
+    "section": "painting",
+    "title": "Посвящение М. А. Булгакову. Триптих, часть 1",
+    "year": "",
+    "size": "70 × 70",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/bulgakov-1.webp",
+    "src": "/images/works/bulgakov-1.webp"
+  },
+  {
+    "id": "bulgakov-2",
+    "section": "painting",
+    "title": "Посвящение М. А. Булгакову. Триптих, часть 2",
+    "year": "",
+    "size": "70 × 70",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/bulgakov-2.webp",
+    "src": "/images/works/bulgakov-2.webp"
+  },
+  {
+    "id": "bulgakov-3",
+    "section": "painting",
+    "title": "Посвящение М. А. Булгакову. Триптих, часть 3",
+    "year": "",
+    "size": "70 × 70",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/bulgakov-3.webp",
+    "src": "/images/works/bulgakov-3.webp"
+  },
+  {
+    "id": "utro",
+    "section": "painting",
+    "title": "Утро",
+    "year": "",
+    "size": "42 × 60",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/utro.webp",
+    "src": "/images/works/utro.webp"
+  },
+  {
+    "id": "amsterdam",
+    "section": "painting",
+    "title": "Амстердам",
+    "year": 2020,
+    "size": "50 × 37",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/amsterdam.webp",
+    "src": "/images/works/amsterdam.webp"
+  },
+  {
+    "id": "dali",
+    "section": "painting",
+    "title": "Дали",
+    "year": 1993,
+    "size": "120 × 90",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/dali.webp",
+    "src": "/images/works/dali.webp"
+  },
+  {
+    "id": "osen-2",
+    "section": "painting",
+    "title": "Осень",
+    "year": 2017,
+    "size": "115 × 65",
+    "technique": "оргалит, акрил",
+    "thumb": "/images/works/thumb/osen-2.webp",
+    "src": "/images/works/osen-2.webp"
+  },
+  {
+    "id": "po-breygelyu",
+    "section": "painting",
+    "title": "По Брейгелю",
+    "year": 2007,
+    "size": "115 × 65",
+    "technique": "оргалит, акрил",
+    "thumb": "/images/works/thumb/po-breygelyu.webp",
+    "src": "/images/works/po-breygelyu.webp"
+  },
+  {
+    "id": "yablochnyy-spas",
+    "section": "painting",
+    "title": "Яблочный Спас",
+    "year": 2005,
+    "size": "40 × 60",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/yablochnyy-spas.webp",
+    "src": "/images/works/yablochnyy-spas.webp"
+  },
+  {
+    "id": "gornyy-peyzazh",
+    "section": "painting",
+    "title": "Горный пейзаж",
+    "year": 2016,
+    "size": "35 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/gornyy-peyzazh.webp",
+    "src": "/images/works/gornyy-peyzazh.webp"
+  },
+  {
+    "id": "golos-bezmolviya",
+    "section": "painting",
+    "title": "Голос безмолвия",
+    "year": 2007,
+    "size": "50 × 30",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/golos-bezmolviya.webp",
+    "src": "/images/works/golos-bezmolviya.webp"
+  },
+  {
+    "id": "aleksandr-1",
+    "section": "painting",
+    "title": "Александр",
+    "year": 2008,
+    "size": "45 × 45",
+    "technique": "оргалит, темпера",
+    "thumb": "/images/works/thumb/aleksandr-1.webp",
+    "src": "/images/works/aleksandr-1.webp"
+  },
+  {
+    "id": "son",
+    "section": "painting",
+    "title": "Сон",
+    "year": 2008,
+    "size": "80 × 60",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/son.webp",
+    "src": "/images/works/son.webp"
+  },
+  {
+    "id": "ten-seydozera",
+    "section": "painting",
+    "title": "Тень Сейдозера",
+    "year": 2008,
+    "size": "80 × 60",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/ten-seydozera.webp",
+    "src": "/images/works/ten-seydozera.webp"
+  },
+  {
+    "id": "nebesnyy-hram",
+    "section": "painting",
+    "title": "Небесный храм",
+    "year": 1999,
+    "size": "50 × 50",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/nebesnyy-hram.webp",
+    "src": "/images/works/nebesnyy-hram.webp"
+  },
+  {
+    "id": "ischezayushchiy-den",
+    "section": "painting",
+    "title": "Исчезающий день",
+    "year": 2008,
+    "size": "60 × 80",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/ischezayushchiy-den.webp",
+    "src": "/images/works/ischezayushchiy-den.webp"
+  },
+  {
+    "id": "giperboreya",
+    "section": "painting",
+    "title": "Гиперборея",
+    "year": 2007,
+    "size": "70 × 30, 110 × 30, 70 × 30",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/giperboreya.webp",
+    "src": "/images/works/giperboreya.webp"
+  },
+  {
+    "id": "nord",
+    "section": "painting",
+    "title": "Nord",
+    "year": 2008,
+    "size": "80 × 60",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/nord.webp",
+    "src": "/images/works/nord.webp"
+  },
+  {
+    "id": "era-vodoleya",
+    "section": "painting",
+    "title": "Эра Водолея",
+    "year": 2001,
+    "size": "90 × 90",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/era-vodoleya.webp",
+    "src": "/images/works/era-vodoleya.webp"
+  },
+  {
+    "id": "sny",
+    "section": "painting",
+    "title": "Сны",
+    "year": 2008,
+    "size": "80 × 60",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/sny.webp",
+    "src": "/images/works/sny.webp"
+  },
+  {
+    "id": "holland-park",
+    "section": "painting",
+    "title": "Holland Park",
+    "year": 1998,
+    "size": "40 × 60",
+    "technique": "оргалит, темпера",
+    "thumb": "/images/works/thumb/holland-park.webp",
+    "src": "/images/works/holland-park.webp"
+  },
+  {
+    "id": "naantali",
+    "section": "painting",
+    "title": "Naantali",
+    "year": 2008,
+    "size": "60 × 80",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/naantali.webp",
+    "src": "/images/works/naantali.webp"
+  },
+  {
+    "id": "posvyashchenie-piteru",
+    "section": "painting",
+    "title": "Посвящение Питеру",
+    "year": 2008,
+    "size": "90 × 90",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/posvyashchenie-piteru.webp",
+    "src": "/images/works/posvyashchenie-piteru.webp"
+  },
+  {
+    "id": "millenium",
+    "section": "painting",
+    "title": "Миллениум",
+    "year": 2002,
+    "size": "45 × 45",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/millenium.webp",
+    "src": "/images/works/millenium.webp"
+  },
+  {
+    "id": "portret-luny",
+    "section": "painting",
+    "title": "Портрет Луны в солнечный день",
+    "year": 2008,
+    "size": "70 × 90",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/portret-luny.webp",
+    "src": "/images/works/portret-luny.webp"
+  },
+  {
+    "id": "posvyashchenie-van-eyku",
+    "section": "painting",
+    "title": "Посвящение Ван Эйку",
+    "year": 2008,
+    "size": "80 × 60",
+    "technique": "холст, темпера",
+    "thumb": "/images/works/thumb/posvyashchenie-van-eyku.webp",
+    "src": "/images/works/posvyashchenie-van-eyku.webp"
+  },
+  {
+    "id": "beskonechnost",
+    "section": "painting",
+    "title": "Бесконечность",
+    "year": 2018,
+    "size": "100 × 100",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/beskonechnost.webp",
+    "src": "/images/works/beskonechnost.webp"
+  },
+  {
+    "id": "kareliya",
+    "section": "painting",
+    "title": "Карелия",
+    "year": 2016,
+    "size": "70 × 120",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kareliya.webp",
+    "src": "/images/works/kareliya.webp"
+  },
+  {
+    "id": "preobrazhenie",
+    "section": "painting",
+    "title": "Преображение",
+    "year": 2022,
+    "size": "55 × 45",
+    "technique": "оргалит, акрил",
+    "thumb": "/images/works/thumb/preobrazhenie.webp",
+    "src": "/images/works/preobrazhenie.webp"
+  },
+  {
+    "id": "kartina-056",
+    "section": "painting",
+    "title": "Затерявшийся в ночи мотылёк",
+    "year": 2023,
+    "size": "50 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-056.webp",
+    "src": "/images/works/kartina-056.webp"
+  },
+  {
+    "id": "kartina-057",
+    "section": "painting",
+    "title": "Мост вздохов",
+    "year": 2017,
+    "size": "66 × 27",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-057.webp",
+    "src": "/images/works/kartina-057.webp"
+  },
+  {
+    "id": "kartina-060",
+    "section": "painting",
+    "title": "Нашествие",
+    "year": 1989,
+    "size": "27 × 47",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-060.webp",
+    "src": "/images/works/kartina-060.webp"
+  },
+  {
+    "id": "kartina-061",
+    "section": "painting",
+    "title": "Пейзаж (Вышний Волочёк)",
+    "year": 1987,
+    "size": "55 × 55",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-061.webp",
+    "src": "/images/works/kartina-061.webp"
+  },
+  {
+    "id": "kartina-062",
+    "section": "painting",
+    "title": "Лондон",
+    "year": 1998,
+    "size": "50 × 30",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-062.webp",
+    "src": "/images/works/kartina-062.webp"
+  },
+  {
+    "id": "kartina-063",
+    "section": "painting",
+    "title": "Атлантик",
+    "year": 2026,
+    "size": "50 × 35",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-063.webp",
+    "src": "/images/works/kartina-063.webp"
+  },
+  {
+    "id": "kartina-064",
+    "section": "painting",
+    "title": "Поток-лоно",
+    "year": 2020,
+    "size": "50 × 35",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-064.webp",
+    "src": "/images/works/kartina-064.webp"
+  },
+  {
+    "id": "kartina-065",
+    "section": "painting",
+    "title": "Переславль-Залесский",
+    "year": 2017,
+    "size": "60 × 35",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-065.webp",
+    "src": "/images/works/kartina-065.webp"
+  },
+  {
+    "id": "kartina-066",
+    "section": "painting",
+    "title": "Занавеска (Вышний Волочёк)",
+    "year": 1999,
+    "size": "60 × 60",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-066.webp",
+    "src": "/images/works/kartina-066.webp"
+  },
+  {
+    "id": "kartina-067",
+    "section": "painting",
+    "title": "Атлантик",
+    "year": 2026,
+    "size": "50 × 35",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-067.webp",
+    "src": "/images/works/kartina-067.webp"
+  },
+  {
+    "id": "kartina-069",
+    "section": "painting",
+    "title": "Коммунальный небоскрёб (эскиз)",
+    "year": 1991,
+    "size": "60 × 40",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-069.webp",
+    "src": "/images/works/kartina-069.webp"
+  },
+  {
+    "id": "kartina-070",
+    "section": "painting",
+    "title": "Ирина",
+    "year": "",
+    "size": "40 × 50",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-070.webp",
+    "src": "/images/works/kartina-070.webp"
+  },
+  {
+    "id": "kartina-071",
+    "section": "painting",
+    "title": "Мост",
+    "year": "",
+    "size": "35 × 50",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-071.webp",
+    "src": "/images/works/kartina-071.webp"
+  },
+  {
+    "id": "kartina-072",
+    "section": "painting",
+    "title": "Мария Магдалина",
+    "year": "",
+    "size": "35 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-072.webp",
+    "src": "/images/works/kartina-072.webp"
+  },
+  {
+    "id": "kartina-073",
+    "section": "painting",
+    "title": "Дионисий",
+    "year": "",
+    "size": "50 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-073.webp",
+    "src": "/images/works/kartina-073.webp"
+  },
+  {
+    "id": "kartina-074",
+    "section": "painting",
+    "title": "Мстино. Зима",
+    "year": "",
+    "size": "40 × 40",
+    "technique": "дерево, акрил",
+    "thumb": "/images/works/thumb/kartina-074.webp",
+    "src": "/images/works/kartina-074.webp"
+  },
+  {
+    "id": "kartina-075",
+    "section": "painting",
+    "title": "Вуаль",
+    "year": "",
+    "size": "40 × 25",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-075.webp",
+    "src": "/images/works/kartina-075.webp"
+  },
+  {
+    "id": "kartina-076",
+    "section": "painting",
+    "title": "Ночь",
+    "year": 2016,
+    "size": "50 × 35",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-076.webp",
+    "src": "/images/works/kartina-076.webp"
+  },
+  {
+    "id": "kartina-077",
+    "section": "painting",
+    "title": "Кирилл",
+    "year": 1986,
+    "size": "40 × 25",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-077.webp",
+    "src": "/images/works/kartina-077.webp"
+  },
+  {
+    "id": "kartina-078",
+    "section": "painting",
+    "title": "Кирилл",
+    "year": 1985,
+    "size": "36 × 32",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-078.webp",
+    "src": "/images/works/kartina-078.webp"
+  },
+  {
+    "id": "kartina-080",
+    "section": "painting",
+    "title": "Хаос",
+    "year": 1998,
+    "size": "35 × 40",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-080.webp",
+    "src": "/images/works/kartina-080.webp"
+  },
+  {
+    "id": "kartina-081",
+    "section": "painting",
+    "title": "Инь-ян",
+    "year": "",
+    "size": "30 × 40",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-081.webp",
+    "src": "/images/works/kartina-081.webp"
+  },
+  {
+    "id": "kartina-082",
+    "section": "painting",
+    "title": "Атлантик",
+    "year": 2015,
+    "size": "50 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-082.webp",
+    "src": "/images/works/kartina-082.webp"
+  },
+  {
+    "id": "kartina-083",
+    "section": "painting",
+    "title": "Атлантик",
+    "year": 2026,
+    "size": "50 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-083.webp",
+    "src": "/images/works/kartina-083.webp"
+  },
+  {
+    "id": "kartina-084",
+    "section": "painting",
+    "title": "Весь мир — Шекспир",
+    "year": 2026,
+    "size": "50 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-084.webp",
+    "src": "/images/works/kartina-084.webp"
+  },
+  {
+    "id": "kartina-085",
+    "section": "painting",
+    "title": "Всевидящее око",
+    "year": 2026,
+    "size": "50 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-085.webp",
+    "src": "/images/works/kartina-085.webp"
+  },
+  {
+    "id": "kartina-086",
+    "section": "painting",
+    "title": "Белые ночи",
+    "year": 2026,
+    "size": "50 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-086.webp",
+    "src": "/images/works/kartina-086.webp"
+  },
+  {
+    "id": "kartina-087",
+    "section": "painting",
+    "title": "Альфа-Омега",
+    "year": 2026,
+    "size": "50 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-087.webp",
+    "src": "/images/works/kartina-087.webp"
+  },
+  {
+    "id": "kartina-088",
+    "section": "painting",
+    "title": "Великая пустота",
+    "year": 2013,
+    "size": "40 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-088.webp",
+    "src": "/images/works/kartina-088.webp"
+  },
+  {
+    "id": "kartina-089",
+    "section": "painting",
+    "title": "В. Высоцкий (кони)",
+    "year": 2026,
+    "size": "70 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-089.webp",
+    "src": "/images/works/kartina-089.webp"
+  },
+  {
+    "id": "kartina-090",
+    "section": "painting",
+    "title": "Без названия",
+    "year": 2026,
+    "size": "60 × 40",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-090.webp",
+    "src": "/images/works/kartina-090.webp"
+  },
+  {
+    "id": "kartina-091",
+    "section": "painting",
+    "title": "Путь",
+    "year": 2003,
+    "size": "50 × 80",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-091.webp",
+    "src": "/images/works/kartina-091.webp"
+  },
+  {
+    "id": "kartina-092",
+    "section": "painting",
+    "title": "Кирилл",
+    "year": 1984,
+    "size": "55 × 55",
+    "technique": "холст, масло",
+    "thumb": "/images/works/thumb/kartina-092.webp",
+    "src": "/images/works/kartina-092.webp"
+  },
+  {
+    "id": "kartina-093",
+    "section": "painting",
+    "title": "Голгофа",
+    "year": 2021,
+    "size": "50 × 70",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-093.webp",
+    "src": "/images/works/kartina-093.webp"
+  },
+  {
+    "id": "kartina-094",
+    "section": "painting",
+    "title": "Этюд",
+    "year": 2019,
+    "size": "50 × 35",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-094.webp",
+    "src": "/images/works/kartina-094.webp"
+  },
+  {
+    "id": "kartina-095",
+    "section": "painting",
+    "title": "Атлантик",
+    "year": 2014,
+    "size": "35 × 50",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-095.webp",
+    "src": "/images/works/kartina-095.webp"
+  },
+  {
+    "id": "kartina-096",
+    "section": "painting",
+    "title": "Мария",
+    "year": 2005,
+    "size": "70 × 90",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-096.webp",
+    "src": "/images/works/kartina-096.webp"
+  },
+  {
+    "id": "kartina-097",
+    "section": "painting",
+    "title": "Мама",
+    "year": 2026,
+    "size": "120 × 70",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-097.webp",
+    "src": "/images/works/kartina-097.webp"
+  },
+  {
+    "id": "kartina-098",
+    "section": "painting",
+    "title": "Маша",
+    "year": 1988,
+    "size": "50 × 60",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-098.webp",
+    "src": "/images/works/kartina-098.webp"
+  },
+  {
+    "id": "kartina-099",
+    "section": "painting",
+    "title": "Ночь",
+    "year": 2003,
+    "size": "70 × 150",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-099.webp",
+    "src": "/images/works/kartina-099.webp"
+  },
+  {
+    "id": "kartina-100",
+    "section": "painting",
+    "title": "Этюд",
+    "year": 2021,
+    "size": "50 × 50",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-100.webp",
+    "src": "/images/works/kartina-100.webp"
+  },
+  {
+    "id": "kartina-101",
+    "section": "painting",
+    "title": "Музыка сфер",
+    "year": 2025,
+    "size": "60 × 230",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-101.webp",
+    "src": "/images/works/kartina-101.webp"
+  },
+  {
+    "id": "kartina-102",
+    "section": "painting",
+    "title": "Стихия",
+    "year": 2020,
+    "size": "100 × 100",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-102.webp",
+    "src": "/images/works/kartina-102.webp"
+  },
+  {
+    "id": "kartina-103",
+    "section": "painting",
+    "title": "Блудный сын",
+    "year": 2026,
+    "size": "180 × 70",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-103.webp",
+    "src": "/images/works/kartina-103.webp"
+  },
+  {
+    "id": "kartina-104",
+    "section": "painting",
+    "title": "Вечные странники",
+    "year": 2021,
+    "size": "80 × 90",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-104.webp",
+    "src": "/images/works/kartina-104.webp"
+  },
+  {
+    "id": "kartina-105",
+    "section": "painting",
+    "title": "Ночной танец",
+    "year": 2016,
+    "size": "70 × 90",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-105.webp",
+    "src": "/images/works/kartina-105.webp"
+  },
+  {
+    "id": "kartina-106",
+    "section": "painting",
+    "title": "Последняя осень",
+    "year": 2011,
+    "size": "50 × 70",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-106.webp",
+    "src": "/images/works/kartina-106.webp"
+  },
+  {
+    "id": "kartina-107",
+    "section": "painting",
+    "title": "Поток",
+    "year": 2026,
+    "size": "20 × 30",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-107.webp",
+    "src": "/images/works/kartina-107.webp"
+  },
+  {
+    "id": "kartina-108",
+    "section": "painting",
+    "title": "Мост вздохов",
+    "year": 2018,
+    "size": "50 × 70",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-108.webp",
+    "src": "/images/works/kartina-108.webp"
+  },
+  {
+    "id": "kartina-109",
+    "section": "painting",
+    "title": "Пейзаж. Закат",
+    "year": 2019,
+    "size": "50 × 70",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-109.webp",
+    "src": "/images/works/kartina-109.webp"
+  },
+  {
+    "id": "kartina-110",
+    "section": "painting",
+    "title": "Послание",
+    "year": 1998,
+    "size": "45 × 55",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-110.webp",
+    "src": "/images/works/kartina-110.webp"
+  },
+  {
+    "id": "kartina-112",
+    "section": "painting",
+    "title": "Мария",
+    "year": 2001,
+    "size": "45 × 55",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-112.webp",
+    "src": "/images/works/kartina-112.webp"
+  },
+  {
+    "id": "kartina-113",
+    "section": "painting",
+    "title": "Утраченные корни",
+    "year": 2006,
+    "size": "70 × 100",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-113.webp",
+    "src": "/images/works/kartina-113.webp"
+  },
+  {
+    "id": "kartina-114",
+    "section": "painting",
+    "title": "Мария",
+    "year": "",
+    "size": "60 × 40",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-114.webp",
+    "src": "/images/works/kartina-114.webp"
+  },
+  {
+    "id": "kartina-115",
+    "section": "painting",
+    "title": "Ланзароте",
+    "year": 2025,
+    "size": "Ø 30",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-115.webp",
+    "src": "/images/works/kartina-115.webp"
+  },
+  {
+    "id": "kartina-116",
+    "section": "painting",
+    "title": "Столкновение",
+    "year": 2025,
+    "size": "70 × 180",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-116.webp",
+    "src": "/images/works/kartina-116.webp"
+  },
+  {
+    "id": "kartina-117",
+    "section": "painting",
+    "title": "Елена",
+    "year": 2013,
+    "size": "80 × 100",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-117.webp",
+    "src": "/images/works/kartina-117.webp"
+  },
+  {
+    "id": "kartina-118",
+    "section": "painting",
+    "title": "Стихия",
+    "year": 2021,
+    "size": "100 × 100",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-118.webp",
+    "src": "/images/works/kartina-118.webp"
+  },
+  {
+    "id": "kartina-119",
+    "section": "painting",
+    "title": "Подснежник",
+    "year": 2010,
+    "size": "60 х 80",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-119.webp",
+    "src": "/images/works/kartina-119.webp"
+  },
+  {
+    "id": "kartina-120",
+    "section": "painting",
+    "title": "Антонио Гауди (посвящение)",
+    "year": 2023,
+    "size": "100 х 70",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-120.webp",
+    "src": "/images/works/kartina-120.webp"
+  },
+  {
+    "id": "kartina-121",
+    "section": "painting",
+    "title": "Стремление",
+    "year": 1995,
+    "size": "140 х 100",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-121.webp",
+    "src": "/images/works/kartina-121.webp"
+  },
+  {
+    "id": "kartina-122",
+    "section": "painting",
+    "title": "Молитва (В. Высоцкий)",
+    "year": 2025,
+    "size": "120 × 120",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-122.webp",
+    "src": "/images/works/kartina-122.webp"
+  },
+  {
+    "id": "kartina-123",
+    "section": "painting",
+    "title": "Георгий Победоносец",
+    "year": 1996,
+    "size": "90 х 90",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-123.webp",
+    "src": "/images/works/kartina-123.webp"
+  },
+  {
+    "id": "kartina-124",
+    "section": "painting",
+    "title": "Пей, Россия, — пей до дна",
+    "year": 1997,
+    "size": "150 х 75",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-124.webp",
+    "src": "/images/works/kartina-124.webp"
+  },
+  {
+    "id": "kartina-125",
+    "section": "painting",
+    "title": "Арсений Тарковский (Свеча)",
+    "year": 2025,
+    "size": "100 × 35",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-125.webp",
+    "src": "/images/works/kartina-125.webp"
+  },
+  {
+    "id": "kartina-126",
+    "section": "painting",
+    "title": "Ван Гог",
+    "year": 1990,
+    "size": "95 х 120",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-126.webp",
+    "src": "/images/works/kartina-126.webp"
+  },
+  {
+    "id": "kartina-127",
+    "section": "painting",
+    "title": "Хиросима",
+    "year": 1985,
+    "size": "90 х 60",
+    "technique": "холст, масло",
+    "thumb": "/images/works/thumb/kartina-127.webp",
+    "src": "/images/works/kartina-127.webp"
+  },
+  {
+    "id": "kartina-128",
+    "section": "painting",
+    "title": "Дом восходящего солнца",
+    "year": 2018,
+    "size": "100 × 100",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-128.webp",
+    "src": "/images/works/kartina-128.webp"
+  },
+  {
+    "id": "kartina-129",
+    "section": "painting",
+    "title": "Кактусы",
+    "year": 2015,
+    "size": "80 х 100",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-129.webp",
+    "src": "/images/works/kartina-129.webp"
+  },
+  {
+    "id": "kartina-130",
+    "section": "painting",
+    "title": "Рождение",
+    "year": 1993,
+    "size": "76 х 96",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-130.webp",
+    "src": "/images/works/kartina-130.webp"
+  },
+  {
+    "id": "kartina-131",
+    "section": "painting",
+    "title": "Вечные странники",
+    "year": 2023,
+    "size": "53 х 67",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-131.webp",
+    "src": "/images/works/kartina-131.webp"
+  },
+  {
+    "id": "kartina-133",
+    "section": "painting",
+    "title": "Диптих. Дом восходящего солнца",
+    "year": 1997,
+    "size": "70 × 70, 70 × 70",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-133.webp",
+    "src": "/images/works/kartina-133.webp"
+  },
+  {
+    "id": "kartina-134",
+    "section": "painting",
+    "title": "Пиццикато",
+    "year": 2009,
+    "size": "80 × 60",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-134.webp",
+    "src": "/images/works/kartina-134.webp"
+  },
+  {
+    "id": "kartina-135",
+    "section": "painting",
+    "title": "Бесконечность",
+    "year": 2018,
+    "size": "80 × 60",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-135.webp",
+    "src": "/images/works/kartina-135.webp"
+  },
+  {
+    "id": "kartina-138",
+    "section": "painting",
+    "title": "Этюд (Галушкина)",
+    "year": "",
+    "size": "45 × 55",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-138.webp",
+    "src": "/images/works/kartina-138.webp"
+  },
+  {
+    "id": "kartina-139",
+    "section": "painting",
+    "title": "Весна-лето",
+    "year": 2023,
+    "size": "35 × 100",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-139.webp",
+    "src": "/images/works/kartina-139.webp"
+  },
+  {
+    "id": "kartina-141",
+    "section": "painting",
+    "title": "Волна",
+    "year": 2025,
+    "size": "Ø 70",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-141.webp",
+    "src": "/images/works/kartina-141.webp"
+  },
+  {
+    "id": "kartina-143",
+    "section": "painting",
+    "title": "Королеха",
+    "year": 2011,
+    "size": "50 × 70",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-143.webp",
+    "src": "/images/works/kartina-143.webp"
+  },
+  {
+    "id": "kartina-144",
+    "section": "painting",
+    "title": "Серф",
+    "year": 2017,
+    "size": "70 × 50",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-144.webp",
+    "src": "/images/works/kartina-144.webp"
+  },
+  {
+    "id": "kartina-145",
+    "section": "painting",
+    "title": "Спуск",
+    "year": 2019,
+    "size": "70 × 50",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-145.webp",
+    "src": "/images/works/kartina-145.webp"
+  },
+  {
+    "id": "kartina-147",
+    "section": "painting",
+    "title": "Пейзаж",
+    "year": "",
+    "size": "",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-147.webp",
+    "src": "/images/works/kartina-147.webp"
+  },
+  {
+    "id": "kartina-148",
+    "section": "painting",
+    "title": "Занавески",
+    "year": 1996,
+    "size": "36 × 67",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-148.webp",
+    "src": "/images/works/kartina-148.webp"
+  },
+  {
+    "id": "kartina-149",
+    "section": "painting",
+    "title": "Утро",
+    "year": 2017,
+    "size": "60 × 42",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-149.webp",
+    "src": "/images/works/kartina-149.webp"
+  },
+  {
+    "id": "kartina-150",
+    "section": "painting",
+    "title": "Триптих. Галактика",
+    "year": 2005,
+    "size": "60 × 42, 60 × 42, 60 × 42",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-150.webp",
+    "src": "/images/works/kartina-150.webp"
+  },
+  {
+    "id": "kartina-151",
+    "section": "painting",
+    "title": "Тень Сейдозера",
+    "year": "",
+    "size": "70 × 50",
+    "technique": "холст, акрил",
+    "thumb": "/images/works/thumb/kartina-151.webp",
+    "src": "/images/works/kartina-151.webp"
+  },
+  {
+    "id": "kartina-153",
+    "section": "painting",
+    "title": "Этюд (Галушкина)",
+    "year": "",
+    "size": "",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-153.webp",
+    "src": "/images/works/kartina-153.webp"
+  },
+  {
+    "id": "kartina-155",
+    "section": "painting",
+    "title": "Ночные окна",
+    "year": 2017,
+    "size": "20 × 20",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-155.webp",
+    "src": "/images/works/kartina-155.webp"
+  },
+  {
+    "id": "kartina-156",
+    "section": "painting",
+    "title": "Мария",
+    "year": "",
+    "size": "",
+    "technique": "дерево, акрил",
+    "thumb": "/images/works/thumb/kartina-156.webp",
+    "src": "/images/works/kartina-156.webp"
+  },
+  {
+    "id": "kartina-157",
+    "section": "painting",
+    "title": "Прикосновение",
+    "year": 2004,
+    "size": "40 × 40",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-157.webp",
+    "src": "/images/works/kartina-157.webp"
+  },
+  {
+    "id": "kartina-158",
+    "section": "painting",
+    "title": "Эд. По - Ворон",
+    "year": 2025,
+    "size": "50 × 40",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-158.webp",
+    "src": "/images/works/kartina-158.webp"
+  },
+  {
+    "id": "kartina-159",
+    "section": "painting",
+    "title": "Смутные чувства",
+    "year": 2005,
+    "size": "37 × 47",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-159.webp",
+    "src": "/images/works/kartina-159.webp"
+  },
+  {
+    "id": "kartina-160",
+    "section": "painting",
+    "title": "Прибой",
+    "year": 2015,
+    "size": "36 × 46",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-160.webp",
+    "src": "/images/works/kartina-160.webp"
+  },
+  {
+    "id": "kartina-161",
+    "section": "painting",
+    "title": "",
+    "year": "",
+    "size": "",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-161.webp",
+    "src": "/images/works/kartina-161.webp"
+  },
+  {
+    "id": "kartina-162",
+    "section": "painting",
+    "title": "Харон",
+    "year": 2011,
+    "size": "35 × 50",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-162.webp",
+    "src": "/images/works/kartina-162.webp"
+  },
+  {
+    "id": "kartina-163",
+    "section": "painting",
+    "title": "Икар. Падение",
+    "year": 2011,
+    "size": "53 × 49",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-163.webp",
+    "src": "/images/works/kartina-163.webp"
+  },
+  {
+    "id": "kartina-164",
+    "section": "painting",
+    "title": "Мост",
+    "year": 2018,
+    "size": "18 × 24",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-164.webp",
+    "src": "/images/works/kartina-164.webp"
+  },
+  {
+    "id": "kartina-165",
+    "section": "painting",
+    "title": "Валаам",
+    "year": 2018,
+    "size": "18 × 30",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-165.webp",
+    "src": "/images/works/kartina-165.webp"
+  },
+  {
+    "id": "kartina-166",
+    "section": "painting",
+    "title": "Закат",
+    "year": 2025,
+    "size": "50 × 35",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-166.webp",
+    "src": "/images/works/kartina-166.webp"
+  },
+  {
+    "id": "kartina-167",
+    "section": "painting",
+    "title": "Ночь",
+    "year": 2023,
+    "size": "35 × 25",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-167.webp",
+    "src": "/images/works/kartina-167.webp"
+  },
+  {
+    "id": "kartina-168",
+    "section": "painting",
+    "title": "Преображение",
+    "year": 2023,
+    "size": "50 × 45",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-168.webp",
+    "src": "/images/works/kartina-168.webp"
+  },
+  {
+    "id": "kartina-169",
+    "section": "painting",
+    "title": "Лагуна",
+    "year": 2025,
+    "size": "40 × 60",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-169.webp",
+    "src": "/images/works/kartina-169.webp"
+  },
+  {
+    "id": "kartina-170",
+    "section": "painting",
+    "title": "Волна",
+    "year": 2013,
+    "size": "50 × 35",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-170.webp",
+    "src": "/images/works/kartina-170.webp"
+  },
+  {
+    "id": "kartina-171",
+    "section": "painting",
+    "title": "День-ночь",
+    "year": 2016,
+    "size": "35 × 50",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-171.webp",
+    "src": "/images/works/kartina-171.webp"
+  },
+  {
+    "id": "kartina-172",
+    "section": "painting",
+    "title": "Силуэты",
+    "year": 2016,
+    "size": "35 × 50",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-172.webp",
+    "src": "/images/works/kartina-172.webp"
+  },
+  {
+    "id": "kartina-173",
+    "section": "painting",
+    "title": "Ночь",
+    "year": 2023,
+    "size": "35 × 25",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-173.webp",
+    "src": "/images/works/kartina-173.webp"
+  },
+  {
+    "id": "kartina-174",
+    "section": "painting",
+    "title": "Высоцкий",
+    "year": 1989,
+    "size": "25 × 25",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-174.webp",
+    "src": "/images/works/kartina-174.webp"
+  },
+  {
+    "id": "kartina-175-2",
+    "section": "painting",
+    "title": "",
+    "year": "",
+    "size": "",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-175-2.webp",
+    "src": "/images/works/kartina-175-2.webp"
+  },
+  {
+    "id": "kartina-176",
+    "section": "sculpture",
+    "title": "",
+    "year": "",
+    "size": "",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-176.webp",
+    "src": "/images/works/kartina-176.webp"
+  },
+  {
+    "id": "kartina-177",
+    "section": "painting",
+    "title": "",
+    "year": "",
+    "size": "",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-177.webp",
+    "src": "/images/works/kartina-177.webp"
+  },
+  {
+    "id": "kartina-178",
+    "section": "painting",
+    "title": "",
+    "year": "",
+    "size": "",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-178.webp",
+    "src": "/images/works/kartina-178.webp"
+  },
+  {
+    "id": "kartina-179",
+    "section": "painting",
+    "title": "",
+    "year": "",
+    "size": "",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-179.webp",
+    "src": "/images/works/kartina-179.webp"
+  },
+  {
+    "id": "aleksandr-2",
+    "section": "sculpture",
+    "title": "Александр",
+    "year": 2020,
+    "size": "Ø 50",
+    "technique": "дерево, левкас",
+    "thumb": "/images/works/thumb/aleksandr-2.webp",
+    "src": "/images/works/aleksandr-2.webp"
+  },
+  {
+    "id": "angel",
+    "section": "sculpture",
+    "title": "Ангел",
+    "year": 2011,
+    "size": "Ø 70",
+    "technique": "дерево, левкас",
+    "thumb": "/images/works/thumb/angel.webp",
+    "src": "/images/works/angel.webp"
+  },
+  {
+    "id": "pushkin",
+    "section": "sculpture",
+    "title": "А. С. Пушкин",
+    "year": "",
+    "size": "20 × 15",
+    "technique": "гипс",
+    "thumb": "/images/works/thumb/pushkin.webp",
+    "src": "/images/works/pushkin.webp"
+  },
+  {
+    "id": "kartina-123-2",
+    "section": "sculpture",
+    "title": "",
+    "year": "",
+    "size": "",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-123-2.webp",
+    "src": "/images/works/kartina-123-2.webp"
+  },
+  {
+    "id": "kartina-124-2",
+    "section": "sculpture",
+    "title": "",
+    "year": "",
+    "size": "",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-124-2.webp",
+    "src": "/images/works/kartina-124-2.webp"
+  },
+  {
+    "id": "kartina-125-2",
+    "section": "sculpture",
+    "title": "",
+    "year": "",
+    "size": "",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-125-2.webp",
+    "src": "/images/works/kartina-125-2.webp"
+  },
+  {
+    "id": "kartina-126-2",
+    "section": "sculpture",
+    "title": "",
+    "year": "",
+    "size": "",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-126-2.webp",
+    "src": "/images/works/kartina-126-2.webp"
+  },
+  {
+    "id": "kartina-110-2",
+    "section": "painting",
+    "title": "",
+    "year": "",
+    "size": "",
+    "technique": "",
+    "thumb": "/images/works/thumb/kartina-110-2.webp",
+    "src": "/images/works/kartina-110-2.webp"
+  },
+  {
+    "id": "dostoevskiy",
+    "section": "sculpture",
+    "title": "Посвящение Ф. М. Достоевскому",
+    "year": 2020,
+    "size": "50 × 34",
+    "technique": "дерево",
+    "thumb": "/images/works/thumb/dostoevskiy.webp",
+    "src": "/images/works/dostoevskiy.webp"
+  },
+  {
+    "id": "vera-nadezhda-lyubov",
+    "section": "sculpture",
+    "title": "Вера, Надежда, Любовь",
+    "year": 2019,
+    "size": "52 × 47",
+    "technique": "дерево, рельеф",
+    "thumb": "/images/works/thumb/vera-nadezhda-lyubov.webp",
+    "src": "/images/works/vera-nadezhda-lyubov.webp"
+  }
+],
+  "contacts": {
+    "title": "Контакты и сотрудничество",
+    "text": "По вопросам приобретения произведений, выставочных проектов, сотрудничества с галереями, кураторами и представителями творческих индустрий вы можете связаться с художником по электронной почте.",
+    "email": {
+       "name": "Электронная почта",
+      "email_content": { "id": "email", "label": "Artkorolevaf@yandex.ru", "href": "Artkorolevaf@yandex.ru", "img": "../../../public/icon-email.png"}
+    },
+    "social": {
+      "name": "Социальные сети",
+      "media_list": [
+              { "id": "instagram", "label": "Instagram", "href": "https://www.instagram.com/koroleff_a_f?xtok=MjIyemE3eGJteDNw", "img": "../../../public/icon-instagram.png"},
+              { "id": "telegram", "label": "Telegram", "href": "https://t.me/artkorolevaf", "img": "../../../public/icon-telegram.png"}
+        ]
+      }
+  },
+  "form": {
+    "img": "../../../public/contact-img.jpg",
+    "title": "Или оставьте свои контакты здесь:",
+    "fields": [
+      { "id": "name", "label": "имя", "type": "text", "required": true },
+      { "id": "email", "label": "электронная почта", "type": "email", "required": true },
+      { "id": "message", "label": "сообщение", "type": "textarea", "required": true },
+      { "id": "phone", "label": "телефон", "type": "tel", "required": false }
+    ],
+    "consent": "Согласен на обработку персональных данных",
+    "button": "отправить"
+  },
+  "footer": {
+    "text": "Александр Королёв, ",
+    "toTop": "наверх",
+    "img": "../../../public/icon-toTop.png"
+  }
+}
