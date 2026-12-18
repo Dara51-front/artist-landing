@@ -1,5 +1,4 @@
 import iconclose from "../../../../public/icon-close.png";
-import { P } from "../../P";
 import styled from "styled-components";
 import data from "../../../../db.json";
 
@@ -71,8 +70,10 @@ export const Menu = styled(MenuContainer)`
   inset: 0;
   z-index: 1000;
 
+  box-sizing: border-box;
   height: 100vh;
-  height: 100svh;
+  height: 100dvh;
+
   padding: clamp(16px, 2vw, 32px);
   background-color: #142333;
 
