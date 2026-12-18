@@ -1,10 +1,10 @@
 {
   "header": {
     "media": {
-      "email" : { "id": "email", "text": "Artkorolevaf@yandex.ru", "href": "Artkorolevaf@yandex.ru", "img": "../../../public/icon-email.png"},
+      "email" : { "id": "email", "text": "Artkorolevaf@yandex.ru", "href": "Artkorolevaf@yandex.ru", "img": "/icon-email.png"},
       "social": [
-        { "id": "instagram", "href": "https://www.instagram.com/koroleff_a_f?xtok=MjIyemE3eGJteDNw", "img": "../../../public/icon-instagram.png"},
-        { "id": "telegram", "href": "https://t.me/artkorolevaf", "img": "../../../public/icon-telegram.png"}
+        { "id": "instagram", "href": "https://www.instagram.com/koroleff_a_f?xtok=MjIyemE3eGJteDNw", "img": "./icon-instagram.png"},
+        { "id": "telegram", "href": "https://t.me/artkorolevaf", "img": "/icon-telegram.png"}
       ]
     },
     "menu": [
@@ -19,7 +19,7 @@
     "title": "Александр Королёв"
   },
   "about": {
-    "src": "../../../public/img-Alexandr.png",
+    "src": "/img-Alexandr.png",
     "slides": [
       {
         "i": 0,
@@ -1791,18 +1791,18 @@
     "text": "По вопросам приобретения произведений, выставочных проектов, сотрудничества с галереями, кураторами и представителями творческих индустрий вы можете связаться с художником по электронной почте.",
     "email": {
        "name": "Электронная почта",
-      "email_content": { "id": "email", "label": "Artkorolevaf@yandex.ru", "href": "Artkorolevaf@yandex.ru", "img": "../../../public/icon-email.png"}
+      "email_content": { "id": "email", "label": "Artkorolevaf@yandex.ru", "href": "Artkorolevaf@yandex.ru", "img": "/icon-email.png"}
     },
     "social": {
       "name": "Социальные сети",
       "media_list": [
-              { "id": "instagram", "label": "Instagram", "href": "https://www.instagram.com/koroleff_a_f?xtok=MjIyemE3eGJteDNw", "img": "../../../public/icon-instagram.png"},
-              { "id": "telegram", "label": "Telegram", "href": "https://t.me/artkorolevaf", "img": "../../../public/icon-telegram.png"}
+              { "id": "instagram", "label": "Instagram", "href": "https://www.instagram.com/koroleff_a_f?xtok=MjIyemE3eGJteDNw", "img": "/icon-instagram.png"},
+              { "id": "telegram", "label": "Telegram", "href": "https://t.me/artkorolevaf", "img": "/icon-telegram.png"}
         ]
       }
   },
   "form": {
-    "img": "../../../public/contact-img.jpg",
+    "img": "/contact-img.jpg",
     "title": "Или оставьте свои контакты здесь:",
     "fields": [
       { "id": "name", "label": "имя", "type": "text", "required": true },
@@ -1816,6 +1816,6 @@
   "footer": {
     "text": "Александр Королёв, ",
     "toTop": "наверх",
-    "img": "../../../public/icon-toTop.png"
+    "img": "/icon-toTop.png"
   }
 }
