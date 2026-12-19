@@ -95,7 +95,7 @@ export const Contacts = styled(ContactsContainer)`
   gap: 4rem;
   align-items: flex-start;
   scroll-margin-top: 60px;
-  padding: 1rem clamp(16px, 2vw, 32px);
+  padding: clamp(32px, 4vw, 64px) clamp(16px, 2vw, 32px);
   background-color: #3c526b;
 
   .contact-links {

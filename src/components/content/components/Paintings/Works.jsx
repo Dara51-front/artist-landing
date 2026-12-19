@@ -63,21 +63,11 @@ const WorksContainer = ({ className, section, number, onOpen }) => {
 
 export const Works = styled(WorksContainer)`
   padding: 1rem clamp(16px, 2vw, 32px) 3rem clamp(16px, 2vw, 32px);
+  background-color: #ffffff;
+  border-bottom: 1px #2f455d8f solid;
 
-  &#painting {
-    background-color: #f6f6f6;
-
-    h2 {
-      color: var(--bg);
-    }
-  }
-
-  &#sculpture {
+  h2 {
     color: var(--bg);
-
-    h2 {
-      color: #f2ebe4;
-    }
   }
 
   .grid {
@@ -173,3 +163,19 @@ export const Works = styled(WorksContainer)`
     padding: 1rem clamp(16px, 2vw, 32px) 3rem clamp(16px, 2vw, 32px);
   }
 `;
+
+// &#painting {
+//     background-color: #ffffff;
+
+//     h2 {
+//       color: var(--bg);
+//     }
+//   }
+
+//  &#sculpture {
+//     color: var(--bg);
+
+//     h2 {
+//       color: #f2ebe4;
+//     }
+//   }

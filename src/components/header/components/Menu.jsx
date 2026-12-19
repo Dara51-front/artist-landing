@@ -1,35 +1,56 @@
+import { useEffect, useState } from "react";
 import iconclose from "../../../../public/icon-close.png";
 import styled from "styled-components";
 import data from "../../../../db.json";
 
+const CLOSE_MS = 400; // должно совпадать с menu-close в стилях
+
 const MenuContainer = ({ className, onMenuClick }) => {
-  const elementToScroll = (id) => document.querySelector(`#${id}`);
+  const [closing, setClosing] = useState(false);
 
-  const goTo = (id) => {
-    onMenuClick();
-
+  const requestClose = (afterClose) => {
+    if (closing) return;
+    setClosing(true);
     setTimeout(() => {
-      document
-        .getElementById(id)
-        ?.scrollIntoView({ behavior: "smooth", block: "start" });
-    }, 50);
+      onMenuClick();
+      afterClose?.();
+    }, CLOSE_MS);
   };
 
+  const goTo = (id) => {
+    requestClose(() => {
+      setTimeout(() => {
+        document
+          .getElementById(id)
+          ?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 50);
+    });
+  };
+
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === "Escape") requestClose();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
+
   return (
-    <div className={className}>
+    <div className={`${className} ${closing ? "closing" : ""}`}>
       <button
         className="iconclose-button"
-        onClick={onMenuClick}
+        onClick={() => requestClose()}
         aria-label="Закрыть меню"
       >
         <img className="iconclose" src={iconclose} alt="" />
       </button>
 
       <nav className="menu-list">
-        {data.header.menu.map((item) => (
+        {data.header.menu.map((item, i) => (
           <button
             className="menu-button"
             key={item.id}
+            style={{ "--i": i }}
             onClick={() => goTo(item.id)}
           >
             {item.label}
@@ -42,7 +63,11 @@ const MenuContainer = ({ className, onMenuClick }) => {
           className="email-button"
           href={`mailto:${data.header.media.email.href}`}
         >
-          <img className="media-button" src={data.header.media.email.img} />
+          <img
+            className="media-button"
+            src={data.header.media.email.img}
+            alt=""
+          />
           <span className="email-text">{data.header.media.email.text}</span>
         </a>
 
@@ -56,7 +81,7 @@ const MenuContainer = ({ className, onMenuClick }) => {
               target="_blank"
               rel="noreferrer"
             >
-              <img className={`icon-media ${item.id}`} src={item.img} />
+              <img className={`icon-media ${item.id}`} src={item.img} alt="" />
             </a>
           ))}
         </div>
@@ -66,6 +91,10 @@ const MenuContainer = ({ className, onMenuClick }) => {
 };
 
 export const Menu = styled(MenuContainer)`
+  /* точка, из которой растёт круг: центр иконки меню в шапке */
+  --ox: calc(100% - clamp(16px, 2vw, 32px) - 22px);
+  --oy: calc(var(--header-h, 72px) / 2);
+
   position: fixed;
   inset: 0;
   z-index: 1000;
@@ -81,6 +110,12 @@ export const Menu = styled(MenuContainer)`
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
+
+  animation: menu-open 0.6s cubic-bezier(0.77, 0, 0.175, 1) backwards;
+
+  &.closing {
+    animation: menu-close ${CLOSE_MS}ms cubic-bezier(0.77, 0, 0.175, 1) both;
+  }
 
   button {
     all: unset;
@@ -131,6 +166,10 @@ export const Menu = styled(MenuContainer)`
     font-size: var(--fs-h3);
 
     transition: transform 0.2s ease;
+
+    /* пункты появляются по очереди после того, как круг раскрылся */
+    animation: menu-item 0.5s ease-out backwards;
+    animation-delay: calc(0.3s + var(--i, 0) * 0.08s);
   }
 
   .menu-button:hover {
@@ -143,6 +182,9 @@ export const Menu = styled(MenuContainer)`
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
+
+    animation: menu-item 0.5s ease-out backwards;
+    animation-delay: 0.65s;
   }
 
   .email-button {
@@ -176,5 +218,61 @@ export const Menu = styled(MenuContainer)`
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
+  }
+
+  /* при закрытии содержимое быстро гаснет */
+  &.closing .menu-button,
+  &.closing .media-list,
+  &.closing .iconclose-button {
+    animation: menu-fade-out 0.2s ease both;
+    animation-delay: 0s;
+  }
+
+  @keyframes menu-open {
+    from {
+      clip-path: circle(0px at var(--ox) var(--oy));
+    }
+    to {
+      clip-path: circle(150vmax at var(--ox) var(--oy));
+    }
+  }
+
+  @keyframes menu-close {
+    from {
+      clip-path: circle(150vmax at var(--ox) var(--oy));
+    }
+    to {
+      clip-path: circle(0px at var(--ox) var(--oy));
+    }
+  }
+
+  @keyframes menu-item {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes menu-fade-out {
+    from {
+      opacity: 1;
+    }
+    to {
+      opacity: 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &,
+    &.closing,
+    .menu-button,
+    .media-list {
+      animation-duration: 0.01s !important;
+      animation-delay: 0s !important;
+    }
   }
 `;

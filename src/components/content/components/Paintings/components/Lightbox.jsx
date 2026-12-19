@@ -9,9 +9,17 @@ const LightboxContainer = ({ className, items, index, onClose, onChange }) => {
   const touchStart = useRef(null);
   const closeRef = useRef(null);
   const lastFocused = useRef(document.activeElement);
+  const direction = useRef(0); // 1 вперёд, -1 назад, 0 первое открытие
 
-  const prev = () => onChange((index - 1 + items.length) % items.length);
-  const next = () => onChange((index + 1) % items.length);
+  const prev = () => {
+    direction.current = -1;
+    onChange((index - 1 + items.length) % items.length);
+  };
+
+  const next = () => {
+    direction.current = 1;
+    onChange((index + 1) % items.length);
+  };
 
   useEffect(() => {
     const onKey = (e) => {
@@ -59,6 +67,13 @@ const LightboxContainer = ({ className, items, index, onClose, onChange }) => {
     }
   };
 
+  const slideClass =
+    direction.current === 1
+      ? "to-next"
+      : direction.current === -1
+        ? "to-prev"
+        : "";
+
   return (
     <div
       className={className}
@@ -66,9 +81,7 @@ const LightboxContainer = ({ className, items, index, onClose, onChange }) => {
       aria-modal="true"
       aria-label={title || "Просмотр работы"}
       onClick={onClose}
-      onTouchStart={(e) => {
-        onTouchStart(e);
-      }}
+      onTouchStart={onTouchStart}
       onTouchEnd={onTouchEnd}
       onTouchCancel={() => {
         touchStart.current = null;
@@ -81,7 +94,9 @@ const LightboxContainer = ({ className, items, index, onClose, onChange }) => {
         onClick={onClose}
         aria-label="Закрыть"
       >
-        <span aria-hidden="true">✕</span>
+        <span className="close-button" aria-hidden="true">
+          ✕
+        </span>
       </button>
 
       {items.length > 1 && (
@@ -94,11 +109,15 @@ const LightboxContainer = ({ className, items, index, onClose, onChange }) => {
           }}
           aria-label="Предыдущая работа"
         >
-          <img src="/iconleft.png" alt="" />
+          <img src="/iconleftblue.png" alt="" />
         </button>
       )}
 
-      <figure className="figure" onClick={(e) => e.stopPropagation()}>
+      <figure
+        key={work.id}
+        className={`figure ${slideClass}`}
+        onClick={(e) => e.stopPropagation()}
+      >
         <img
           className="photo"
           src={work.src}
@@ -107,6 +126,7 @@ const LightboxContainer = ({ className, items, index, onClose, onChange }) => {
         {(title || meta) && (
           <figcaption className="caption">
             {title && <span className="title">{title}</span>}
+            <br />
             {meta && <span className="meta">{meta}</span>}
           </figcaption>
         )}
@@ -122,7 +142,7 @@ const LightboxContainer = ({ className, items, index, onClose, onChange }) => {
           }}
           aria-label="Следующая работа"
         >
-          <img src="/iconright.png" alt="" />
+          <img src="/iconrightblue.png" alt="" />
         </button>
       )}
     </div>
@@ -133,7 +153,7 @@ export const Lightbox = styled(LightboxContainer)`
   position: fixed;
   inset: 0;
   z-index: 2000;
-  background: rgba(20, 35, 51, 0.96);
+  background: rgb(255, 255, 255);
 
   display: flex;
   align-items: center;
@@ -158,13 +178,16 @@ export const Lightbox = styled(LightboxContainer)`
     position: absolute;
     top: 12px;
     right: 12px;
-    width: 44px;
-    height: 44px;
+    width: clamp(34px, 2vw, 38px);
+    height: clamp(34px, 2vw, 38px);
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 1.5rem;
-    color: var(--text);
+  }
+
+  .close-button {
+    color: var(--bg);
   }
 
   .nav {
@@ -185,6 +208,52 @@ export const Lightbox = styled(LightboxContainer)`
     flex-direction: column;
     align-items: center;
     gap: 1rem;
+    animation: lb-fade 0.3s ease-out both;
+  }
+
+  .figure.to-next {
+    animation-name: lb-from-right;
+  }
+
+  .figure.to-prev {
+    animation-name: lb-from-left;
+  }
+
+  @keyframes lb-fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes lb-from-right {
+    from {
+      opacity: 0;
+      transform: translateX(40px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes lb-from-left {
+    from {
+      opacity: 0;
+      transform: translateX(-40px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .figure {
+      animation: none !important;
+    }
   }
 
   .photo {
@@ -208,7 +277,12 @@ export const Lightbox = styled(LightboxContainer)`
   .title {
     font-family: var(--font-display);
     font-size: var(--fs-h3);
-    color: var(--accent);
+    color: var(--bg-deep);
+  }
+
+  .meta {
+    color: var(--bg);
+    font-size: var(--fs-body);
   }
 
   @media (max-width: 600px) {
