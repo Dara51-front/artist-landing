@@ -316,16 +316,6 @@
     "src": "/images/works/bulgakov-3.webp"
   },
   {
-    "id": "utro",
-    "section": "painting",
-    "title": "Утро",
-    "year": "",
-    "size": "42 × 60",
-    "technique": "картон, акрил",
-    "thumb": "/images/works/thumb/utro.webp",
-    "src": "/images/works/utro.webp"
-  },
-  {
     "id": "amsterdam",
     "section": "painting",
     "title": "Амстердам",
@@ -1345,6 +1335,16 @@
     "thumb": "/images/works/thumb/kartina-141.webp",
     "src": "/images/works/kartina-141.webp"
   },
+    {
+    "id": "kartina-142",
+    "section": "painting",
+    "title": "Юкка",
+    "year": 2024,
+    "size": "",
+    "technique": "картон, акрил",
+    "thumb": "/images/works/thumb/kartina-142.webp",
+    "src": "/images/works/kartina-142.webp"
+  },
   {
     "id": "kartina-143",
     "section": "painting",
@@ -1461,7 +1461,7 @@
     "title": "Прикосновение",
     "year": 2004,
     "size": "40 × 40",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-157.webp",
     "src": "/images/works/kartina-157.webp"
   },
@@ -1471,7 +1471,7 @@
     "title": "Эд. По - Ворон",
     "year": 2025,
     "size": "50 × 40",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-158.webp",
     "src": "/images/works/kartina-158.webp"
   },
@@ -1481,7 +1481,7 @@
     "title": "Смутные чувства",
     "year": 2005,
     "size": "37 × 47",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-159.webp",
     "src": "/images/works/kartina-159.webp"
   },
@@ -1491,7 +1491,7 @@
     "title": "Прибой",
     "year": 2015,
     "size": "36 × 46",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-160.webp",
     "src": "/images/works/kartina-160.webp"
   },
@@ -1511,7 +1511,7 @@
     "title": "Харон",
     "year": 2011,
     "size": "35 × 50",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-162.webp",
     "src": "/images/works/kartina-162.webp"
   },
@@ -1521,7 +1521,7 @@
     "title": "Икар. Падение",
     "year": 2011,
     "size": "53 × 49",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-163.webp",
     "src": "/images/works/kartina-163.webp"
   },
@@ -1531,7 +1531,7 @@
     "title": "Мост",
     "year": 2018,
     "size": "18 × 24",
-    "technique": "",
+    "technique": "холст, акрил",
     "thumb": "/images/works/thumb/kartina-164.webp",
     "src": "/images/works/kartina-164.webp"
   },
@@ -1541,7 +1541,7 @@
     "title": "Валаам",
     "year": 2018,
     "size": "18 × 30",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-165.webp",
     "src": "/images/works/kartina-165.webp"
   },
@@ -1551,7 +1551,7 @@
     "title": "Закат",
     "year": 2025,
     "size": "50 × 35",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-166.webp",
     "src": "/images/works/kartina-166.webp"
   },
@@ -1561,7 +1561,7 @@
     "title": "Ночь",
     "year": 2023,
     "size": "35 × 25",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-167.webp",
     "src": "/images/works/kartina-167.webp"
   },
@@ -1571,7 +1571,7 @@
     "title": "Преображение",
     "year": 2023,
     "size": "50 × 45",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-168.webp",
     "src": "/images/works/kartina-168.webp"
   },
@@ -1581,7 +1581,7 @@
     "title": "Лагуна",
     "year": 2025,
     "size": "40 × 60",
-    "technique": "",
+    "technique": "холст, акрил",
     "thumb": "/images/works/thumb/kartina-169.webp",
     "src": "/images/works/kartina-169.webp"
   },
@@ -1591,7 +1591,7 @@
     "title": "Волна",
     "year": 2013,
     "size": "50 × 35",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-170.webp",
     "src": "/images/works/kartina-170.webp"
   },
@@ -1601,7 +1601,7 @@
     "title": "День-ночь",
     "year": 2016,
     "size": "35 × 50",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-171.webp",
     "src": "/images/works/kartina-171.webp"
   },
@@ -1611,7 +1611,7 @@
     "title": "Силуэты",
     "year": 2016,
     "size": "35 × 50",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-172.webp",
     "src": "/images/works/kartina-172.webp"
   },
@@ -1621,7 +1621,7 @@
     "title": "Ночь",
     "year": 2023,
     "size": "35 × 25",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-173.webp",
     "src": "/images/works/kartina-173.webp"
   },
@@ -1631,7 +1631,7 @@
     "title": "Высоцкий",
     "year": 1989,
     "size": "25 × 25",
-    "technique": "",
+    "technique": "картон, акрил",
     "thumb": "/images/works/thumb/kartina-174.webp",
     "src": "/images/works/kartina-174.webp"
   },

@@ -47,7 +47,7 @@ export const Hero = styled(HeroContainer)`
   .overlay {
     position: absolute;
     inset: 0;
-    background: rgba(5, 0, 0, 0.35);
+    background: rgba(5, 0, 0, 0.2);
     z-index: 1;
   }
 
