@@ -82,6 +82,7 @@ export const SlideList = styled(SlideListConteiner)`
 
   ul {
     position: relative;
+    margin: 0;
   }
 
   .extra {

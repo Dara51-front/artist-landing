@@ -81,7 +81,7 @@ const FormContainer = ({ className }) => {
               color="var(--text)"
               size="var(--fs-lead)"
               align="left"
-              margin="1rem 0 0 0"
+              margin="2rem"
             >
               Спасибо! Сообщение отправлено.
             </P>{" "}
@@ -281,7 +281,7 @@ export const Form = styled(FormContainer)`
   }
 
   .send-ok {
-    height: calc((1.6em + 1rem) * 9.2);
+    height: 100%;
     display: flex;
     align-items: center;
   }

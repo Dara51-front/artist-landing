@@ -44,7 +44,7 @@ const AboutMobileContainer = ({ className }) => {
               >
                 {content.title}
               </H1>
-              {content.paragraphs?.map((p) => (
+              {content.paragraphs?.map((p, i) => (
                 <P
                   wrap="balance"
                   color="#F2EBE4"
@@ -52,6 +52,7 @@ const AboutMobileContainer = ({ className }) => {
                   align="left"
                   margin="0"
                   weight="300"
+                  key={i}
                 >
                   {p}
                 </P>
@@ -77,11 +78,10 @@ export const AboutMobile = styled(AboutMobileContainer)`
   flex-direction: column;
   align-items: flex-start;
 
-
   .text-block {
     width: 100%;
     align-self: center;
- padding: 1rem clamp(16px, 2vw, 32px) 3rem clamp(16px, 2vw, 32px);
+    padding: 1rem clamp(16px, 2vw, 32px) 3rem clamp(16px, 2vw, 32px);
   }
 
   .cards {
@@ -89,6 +89,7 @@ export const AboutMobile = styled(AboutMobileContainer)`
     gap: 1.5rem;
     width: 100%;
     overflow-x: auto;
+    overflow-y: hidden;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
@@ -111,7 +112,7 @@ export const AboutMobile = styled(AboutMobileContainer)`
     aspect-ratio: 5 / 3;
 
     width: 100%;
-\    background-image: url("/img-Alexandr.PNG");
+    background-image: url("/img-Alexandr.PNG");
     background-size: cover;
     background-position: center top;
   }
